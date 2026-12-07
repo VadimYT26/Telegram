@@ -1,2 +1,0 @@
-# Telegram
-It is Telegram
